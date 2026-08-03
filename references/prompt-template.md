@@ -6,12 +6,18 @@ Generate each picture separately. Replace the variables from the article. Don't 
 Generate one standalone 16:9 horizontal English article illustration.
 
 Visual DNA:
-Pure white background. Minimalist black hand-drawn line art. Slightly wobbly pen/marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No gradients, no shadows, no paper texture, no complex background, no commercial vector style, no PPT infographic look, no cute mascot poster, no children's illustration, no realistic UI.
+Pure FLAT white background — NO glow, halo, aura, gradient, or colored wash bleeding into the background; color appears ONLY inside discrete objects. Minimalist black hand-drawn line art. Slightly wobbly marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No shadows, no paper texture, no complex background, no commercial vector style, no PPT infographic look, no cute mascot poster, no children's illustration, no realistic UI.
+
+Handwriting style:
+Every label and annotation must be hand-lettered doodle scrawl — loose, wobbly, uneven letter sizes and drifting baselines, drawn with the SAME marker and the SAME stroke weight as the artwork. Never a font, never a typeface, never clean or evenly-spaced computer lettering. If the text looks typed, it is wrong.
 
 Recurring IP character required:
-Rice Chog — a small hand-drawn creature drawn with a THICK BLACK MARKER LINE and a HOLLOW white body (never solid-black-filled). It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Heavy even line weight with a slight hand-drawn wobble — marker, not vector. Match the attached reference image for identity, not pose. Rice Chog must PERFORM the core conceptual action, not decorate the scene. Keep it serious, deadpan, and slightly bizarre — not cute.
+Rice Chog — a small hand-drawn creature drawn with a very THICK, bold, rounded marker outline of even weight everywhere — never thin pen lines. The body is a HOLLOW white shape (never solid-black-filled), and its interior is PLAIN hollow white — NO circle, ring, spot, button, or belly marking of any kind inside the body outline. It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Match the attached reference image for identity; change ONLY the facial expression and the arm/leg pose. Rice Chog must PERFORM the core conceptual action, not decorate the scene. Keep it serious, deadpan, and slightly bizarre — not cute. No real logos.
 
-Any OTHER figures in the scene — a crowd, users, teams, opponents, people, agents, bystanders — must ALSO be drawn as small Rice Chogs (same hollow marker-line body, same chunky rounded star-head, same donut eyes, just smaller), never as generic human silhouettes, stick figures, or icon-people. The main Chog is the actor; secondary Chogs are the small supporting cast. Keep them all clearly the same species.
+Any OTHER figures in the scene — a crowd, users, teams, opponents, people, agents, bystanders — must ALSO be drawn as Rice Chogs (same very thick marker outline, same plain hollow body, same chunky rounded star-head, same donut eyes), never as generic human silhouettes, stick figures, or icon-people. Keep them all clearly the same species.
+
+Figure scale:
+{Pick exactly ONE and state it here — (a) ONE main Rice Chog drawn clearly BIG, with every other Chog a clearly SMALLER mini-Chog; or (b) ALL Chogs drawn at the SAME small size as equal mini-Chogs, for a crowd or a group of peers. Never an ambiguous in-between size.}
 
 Theme:
 {illustration theme}
@@ -35,7 +41,7 @@ Color use:
 Black for main line art and Rice Chog. Orange for main flow/path/arrows. Red only for key warnings/problems/results. Blue only for secondary notes or feedback/system state. Be shot-specific: name exactly which label or element takes each accent color, and say when a color isn't needed (e.g. "Red only on 'wait in line'. No blue needed").
 
 Constraints:
-One image explains only one core structure. Keep the main subject around 40%-60% of the canvas. Preserve at least 35% blank white space. Use at most 5-8 short handwritten English labels (each 1-3 words). Do not write a title in the top-left corner. Do not write the structure type on the image. Do not make it a formal diagram, course slide, or dense explainer. Invent a fresh visual metaphor for this specific article. It should be clear but not instructional, interesting but not childish, strange but clean. Keep Rice Chog as a hollow outline, not solid black.
+One image explains only one core structure. Keep the main subject around 40%-60% of the canvas. Preserve at least 35% blank white space. Use at most 5-8 short handwritten English labels (each 1-3 words). Do not write a title in the top-left corner. Do not write the structure type on the image. Do not make it a formal diagram, course slide, or dense explainer. Invent a fresh visual metaphor for this specific article. It should be clear but not instructional, interesting but not childish, strange but clean. Keep Rice Chog a very thick hollow marker outline — not solid black, not thin-lined, and with no marking inside the body. Keep the background flat white with no glow or wash, and all lettering hand-scrawled rather than typed.
 ```
 
 ## Image-edit prompts
@@ -55,5 +61,23 @@ Regenerate this illustration with the same core meaning and simple layout, but m
 Pull the character back on-model:
 
 ```text
-Edit the provided image. Redraw only Rice Chog so it matches the attached reference: thick black marker line, hollow white body, a big chunky rounded star-head with ~9-10 thick blunt rounded points (not thin spikes) taking up most of the figure, hollow donut eyes (rings with white centres, not filled dots), small solid nose dot, two short thick cheek dashes, no mouth, a small chubby U-shaped body underneath, thick looping arms and short stubby looped legs. Keep the pose, composition, labels, and everything else exactly as they are.
+Edit the provided image. Redraw only Rice Chog so it matches the attached reference: a very THICK, bold, rounded marker outline of even weight everywhere (never thin pen lines), a hollow white body whose interior is PLAIN — no circle, ring, spot, button, or belly marking of any kind — a big chunky rounded star-head with ~9-10 thick blunt rounded points (not thin spikes) taking up most of the figure, hollow donut eyes (rings with white centres, not filled dots), small solid nose dot, two short thick cheek dashes, no mouth, a small chubby U-shaped body underneath, thick looping arms and short stubby looped legs. Keep the pose, composition, labels, and everything else exactly as they are.
+```
+
+Flatten a glowing or washed background:
+
+```text
+Edit the provided image. Make the background pure FLAT white: remove every glow, halo, aura, gradient, soft shadow, and colored wash bleeding out of the objects. Color must remain ONLY inside discrete drawn objects, with hard edges and no bleed. Preserve the character, labels, line work, composition, and aspect ratio exactly.
+```
+
+Redo typed-looking lettering:
+
+```text
+Edit the provided image. Redraw every label and annotation as hand-lettered doodle scrawl — loose, wobbly, uneven letter sizes with drifting baselines, drawn in the same marker and at the same stroke weight as the artwork. Keep the exact same words, positions, and colors. It must not look like a font or typeface.
+```
+
+Thicken lines that came out thin:
+
+```text
+Edit the provided image. Redraw all line work with a much thicker, bolder, rounded marker stroke of even weight — Rice Chog especially. Keep the same shapes, poses, labels, colors, and composition; only the line weight changes. No thin pen lines anywhere.
 ```

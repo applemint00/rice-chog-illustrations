@@ -16,6 +16,11 @@ A shot list file has, in order:
 Every per-shot prompt block is self-contained and copy-pasteable — the user runs it directly.
 Do not write a loose bulleted shot description instead of the fenced prompt; **the fenced prompt IS the deliverable.**
 
+Every prompt block carries the full boilerplate: Visual DNA (flat white, no glow), Handwriting style,
+the canonical Rice Chog paragraph from `chog-ip.md`, the "all other figures are Chogs" rule, and —
+whenever more than one Chog appears — an explicit **Figure scale** line choosing either *one BIG main
+Chog + clearly smaller minis* or *all equal minis*. Never leave scale unstated.
+
 Default 4–8 shots. Very short source: 1–3. Long source: don't casually exceed 9.
 
 ---
@@ -44,12 +49,18 @@ Core arc: **1,2,4** (must). **3** = optional detail.
 Generate one standalone 16:9 horizontal English article illustration.
 
 Visual DNA:
-Pure white background. Minimalist black hand-drawn line art. Slightly wobbly pen/marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No gradients, no shadows, no paper texture, no complex background, no commercial vector style, no PPT look, no cute mascot poster, no children's illustration, no realistic UI.
+Pure FLAT white background — NO glow, halo, aura, gradient, or colored wash bleeding into the background; color appears ONLY inside discrete objects. Minimalist black hand-drawn line art. Slightly wobbly marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No shadows, no paper texture, no complex background, no commercial vector style, no PPT look, no cute mascot poster, no children's illustration, no realistic UI.
+
+Handwriting style:
+Every label and annotation must be hand-lettered doodle scrawl — loose, wobbly, uneven letter sizes and drifting baselines, drawn with the SAME marker and the SAME stroke weight as the artwork. Never a font, never a typeface. If the text looks typed, it is wrong.
 
 Recurring IP character required:
-Rice Chog — a small hand-drawn creature drawn with a THICK BLACK MARKER LINE and a HOLLOW white body (never solid-black-filled). It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Heavy even line weight with a slight hand-drawn wobble — marker, not vector. Match the attached reference image for identity, not pose. Chog must PERFORM the core action, not decorate.
+Rice Chog — a small hand-drawn creature drawn with a very THICK, bold, rounded marker outline of even weight everywhere — never thin pen lines. The body is a HOLLOW white shape (never solid-black-filled), and its interior is PLAIN hollow white — NO circle, ring, spot, button, or belly marking of any kind inside the body outline. It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Match the attached reference image for identity; change ONLY the facial expression and the arm/leg pose. Chog must PERFORM the core action, not decorate. No real logos.
 
-Any OTHER figures in the scene — a crowd, users, teams, opponents, people, agents, bystanders — must ALSO be drawn as small Rice Chogs (same hollow marker-line body, same chunky rounded star-head, same donut eyes, just smaller), never as generic human silhouettes, stick figures, or icon-people.
+Any OTHER figures in the scene — a crowd, users, teams, opponents, people, agents, bystanders — must ALSO be drawn as Rice Chogs (same very thick marker outline, same plain hollow body, same chunky rounded star-head, same donut eyes), never as generic human silhouettes, stick figures, or icon-people.
+
+Figure scale:
+ONE main Rice Chog drawn clearly BIG; any other Chog is a clearly SMALLER mini-Chog. Never an ambiguous in-between size.
 
 Theme:
 Every task is rehearsed on a fake stage before it touches the real one.
@@ -73,7 +84,7 @@ Color use:
 Black for line art and Chog. Orange for the flow between the two halves. Red only on "straight in". No blue needed.
 
 Constraints:
-One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 5-8 short English labels. No top-left title. Not a formal diagram or slide. Keep Chog a hollow marker outline, not solid black, with the chunky star-head and donut eyes. Fresh metaphor, clear but not instructional, strange but clean.
+One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 5-8 short English labels. No top-left title. Not a formal diagram or slide. Keep Chog a very thick hollow marker outline — not solid black, not thin-lined, no marking inside the body — with the chunky star-head and donut eyes. Flat white background, no glow or wash. All lettering hand-scrawled, never typed. Fresh metaphor, clear but not instructional, strange but clean.
 ```
 
 ---
@@ -84,10 +95,13 @@ One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 
 Generate one standalone 16:9 horizontal English article illustration.
 
 Visual DNA:
-Pure white background. Minimalist black hand-drawn line art. Slightly wobbly pen/marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No gradients, no shadows, no paper texture, no complex background, no commercial vector style, no PPT look, no cute mascot poster, no children's illustration, no realistic UI.
+Pure FLAT white background — NO glow, halo, aura, gradient, or colored wash bleeding into the background; color appears ONLY inside discrete objects. Minimalist black hand-drawn line art. Slightly wobbly marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No shadows, no paper texture, no complex background, no commercial vector style, no PPT look, no cute mascot poster, no children's illustration, no realistic UI.
+
+Handwriting style:
+Every label and annotation must be hand-lettered doodle scrawl — loose, wobbly, uneven letter sizes and drifting baselines, drawn with the SAME marker and the SAME stroke weight as the artwork. Never a font, never a typeface. If the text looks typed, it is wrong.
 
 Recurring IP character required:
-Rice Chog — a small hand-drawn creature drawn with a THICK BLACK MARKER LINE and a HOLLOW white body (never solid-black-filled). It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Heavy even line weight with a slight hand-drawn wobble — marker, not vector. Match the attached reference image for identity, not pose. Chog must PERFORM the core action, not decorate.
+Rice Chog — a small hand-drawn creature drawn with a very THICK, bold, rounded marker outline of even weight everywhere — never thin pen lines. The body is a HOLLOW white shape (never solid-black-filled), and its interior is PLAIN hollow white — NO circle, ring, spot, button, or belly marking of any kind inside the body outline. It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Match the attached reference image for identity; change ONLY the facial expression and the arm/leg pose. Chog must PERFORM the core action, not decorate. No real logos.
 
 Theme:
 Rehearsal is not free — every task carries a duplicate it will throw away.
@@ -111,7 +125,7 @@ Color use:
 Black for line art and Chog. Orange for the path. Red only on "thrown away". No blue needed.
 
 Constraints:
-One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 5-8 short English labels. No top-left title. Not a formal diagram or slide. Keep Chog a hollow marker outline, not solid black, with the chunky star-head and donut eyes. Fresh metaphor, clean and deadpan.
+One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 5-8 short English labels. No top-left title. Not a formal diagram or slide. Keep Chog a very thick hollow marker outline — not solid black, not thin-lined, no marking inside the body — with the chunky star-head and donut eyes. Flat white background, no glow or wash. All lettering hand-scrawled, never typed. Fresh metaphor, clean and deadpan.
 ```
 
 ---
@@ -122,10 +136,13 @@ One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 
 Generate one standalone 16:9 horizontal English article illustration.
 
 Visual DNA:
-Pure white background. Minimalist black hand-drawn line art. Slightly wobbly pen/marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No gradients, no shadows, no paper texture, no complex background, no commercial vector style, no PPT look, no cute mascot poster, no children's illustration, no realistic UI.
+Pure FLAT white background — NO glow, halo, aura, gradient, or colored wash bleeding into the background; color appears ONLY inside discrete objects. Minimalist black hand-drawn line art. Slightly wobbly marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No shadows, no paper texture, no complex background, no commercial vector style, no PPT look, no cute mascot poster, no children's illustration, no realistic UI.
+
+Handwriting style:
+Every label and annotation must be hand-lettered doodle scrawl — loose, wobbly, uneven letter sizes and drifting baselines, drawn with the SAME marker and the SAME stroke weight as the artwork. Never a font, never a typeface. If the text looks typed, it is wrong.
 
 Recurring IP character required:
-Rice Chog — a small hand-drawn creature drawn with a THICK BLACK MARKER LINE and a HOLLOW white body (never solid-black-filled). It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Heavy even line weight with a slight hand-drawn wobble — marker, not vector. Match the attached reference image for identity, not pose. Chog must PERFORM the core action, not decorate.
+Rice Chog — a small hand-drawn creature drawn with a very THICK, bold, rounded marker outline of even weight everywhere — never thin pen lines. The body is a HOLLOW white shape (never solid-black-filled), and its interior is PLAIN hollow white — NO circle, ring, spot, button, or belly marking of any kind inside the body outline. It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Match the attached reference image for identity; change ONLY the facial expression and the arm/leg pose. Chog must PERFORM the core action, not decorate. No real logos.
 
 Theme:
 Passing the rehearsal does not guarantee the real run.
@@ -149,7 +166,7 @@ Color use:
 Black for line art and Chog. Orange only on the stamp. Red only on the wire and "still trips". No blue needed.
 
 Constraints:
-One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 5-8 short English labels. No top-left title. Not a formal diagram or slide. Keep Chog a hollow marker outline, not solid black, with the chunky star-head and donut eyes. Clean, deadpan, a little absurd.
+One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 5-8 short English labels. No top-left title. Not a formal diagram or slide. Keep Chog a very thick hollow marker outline — not solid black, not thin-lined, no marking inside the body — with the chunky star-head and donut eyes. Flat white background, no glow or wash. All lettering hand-scrawled, never typed. Clean, deadpan, a little absurd.
 ```
 
 ---
@@ -160,10 +177,13 @@ One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 
 Generate one standalone 16:9 horizontal English article illustration.
 
 Visual DNA:
-Pure white background. Minimalist black hand-drawn line art. Slightly wobbly pen/marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No gradients, no shadows, no paper texture, no complex background, no commercial vector style, no PPT look, no cute mascot poster, no children's illustration, no realistic UI.
+Pure FLAT white background — NO glow, halo, aura, gradient, or colored wash bleeding into the background; color appears ONLY inside discrete objects. Minimalist black hand-drawn line art. Slightly wobbly marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No shadows, no paper texture, no complex background, no commercial vector style, no PPT look, no cute mascot poster, no children's illustration, no realistic UI.
+
+Handwriting style:
+Every label and annotation must be hand-lettered doodle scrawl — loose, wobbly, uneven letter sizes and drifting baselines, drawn with the SAME marker and the SAME stroke weight as the artwork. Never a font, never a typeface. If the text looks typed, it is wrong.
 
 Recurring IP character required:
-Rice Chog — a small hand-drawn creature drawn with a THICK BLACK MARKER LINE and a HOLLOW white body (never solid-black-filled). It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Heavy even line weight with a slight hand-drawn wobble — marker, not vector. Match the attached reference image for identity, not pose. Chog must PERFORM the core action, not decorate.
+Rice Chog — a small hand-drawn creature drawn with a very THICK, bold, rounded marker outline of even weight everywhere — never thin pen lines. The body is a HOLLOW white shape (never solid-black-filled), and its interior is PLAIN hollow white — NO circle, ring, spot, button, or belly marking of any kind inside the body outline. It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Match the attached reference image for identity; change ONLY the facial expression and the arm/leg pose. Chog must PERFORM the core action, not decorate. No real logos.
 
 Theme:
 The trade is real: far fewer rejects, but everything starts later.
@@ -187,5 +207,5 @@ Color use:
 Black for line art and Chog. Orange on the clock hand. Red only on "started late". Blue only on the dashed outline of the taller stack.
 
 Constraints:
-One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 5-8 short English labels. No top-left title. Not a chart or slide — a hand-drawn scene. Keep Chog a hollow marker outline, not solid black, with the chunky star-head and donut eyes. Clean, deadpan, strange but clear.
+One core structure. Subject ~40-60% of canvas, keep ≥35% white space. At most 5-8 short English labels. No top-left title. Not a chart or slide — a hand-drawn scene. Keep Chog a very thick hollow marker outline — not solid black, not thin-lined, no marking inside the body — with the chunky star-head and donut eyes. Flat white background, no glow or wash. All lettering hand-scrawled, never typed. Clean, deadpan, strange but clear.
 ```
