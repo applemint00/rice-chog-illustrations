@@ -96,6 +96,10 @@ After generating, run `references/qa-checklist.md`. Regenerate or locally edit i
 - Style too cute, childish, stiff
 - Background isn't clean white
 - Chog rendered solid-black instead of hollow outline
+- Background has a glow, halo, aura, gradient, or colored wash instead of flat white
+- Labels rendered in a font or typeface instead of hand-scrawled marker lettering
+- Line weight came out thin instead of a thick bold marker stroke
+- A circle, ring, spot, button, or pattern appeared inside Chog's body
 - People drawn as human/user icons instead of mini-Chogs
 - A gate/arch/machine drawn with doubled lines or a boxy base
 
