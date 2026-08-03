@@ -37,21 +37,23 @@ Give it a source and it will:
 
 ## Install
 
+**[⬇ Download the latest skill zip](https://github.com/applemint00/rice-chog-illustrations/releases/latest/download/rice-chog-illustrations-skill.zip)** — or browse [all releases](https://github.com/applemint00/rice-chog-illustrations/releases).
+
 ### claude.ai
 
-Settings → **Capabilities** → **Skills** → upload the repository as a `.zip`.
+Download the zip above, then go to Settings → **Capabilities** → **Skills** and upload it.
 
 ### Claude Code
 
-Copy the folder into your skills directory:
+Clone straight into your skills directory:
 
 ```bash
-git clone https://github.com/<you>/rice-chog-illustrations.git
-cp -R rice-chog-illustrations ~/.claude/skills/chog-summary-illustrations
+git clone https://github.com/applemint00/rice-chog-illustrations.git \
+  ~/.claude/skills/chog-summary-illustrations
 ```
 
-The folder name **`chog-summary-illustrations`** is recommended — it matches the skill name
-used inside `SKILL.md`.
+The folder name **`chog-summary-illustrations`** matters — it matches the skill name declared in
+`SKILL.md`.
 
 ## Using it
 
