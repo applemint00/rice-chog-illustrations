@@ -18,10 +18,19 @@ Topic chosen fresh (NOT copying the reference art's harness or funnel).
 Generate one standalone 16:9 horizontal English article illustration.
 
 Visual DNA:
-Pure white background. Minimalist black hand-drawn line art. Slightly wobbly pen/marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No gradients, no shadows, no paper texture, no complex background, no commercial vector style, no PPT infographic look, no cute mascot poster, no children's illustration, no realistic UI.
+Pure FLAT white background — NO glow, halo, aura, gradient, or colored wash bleeding into the background; color appears ONLY inside discrete objects. Minimalist black hand-drawn line art. Slightly wobbly marker lines. Lots of empty white space. Sparse red/orange/blue handwritten English annotations. Clean absurd product-sketch feeling. No shadows, no paper texture, no complex background, no commercial vector style, no PPT infographic look, no cute mascot poster, no children's illustration, no realistic UI.
+
+Handwriting style:
+Every label and annotation must be hand-lettered doodle scrawl — loose, wobbly, uneven letter sizes and drifting baselines, drawn with the SAME marker and the SAME stroke weight as the artwork. Never a font, never a typeface. If the text looks typed, it is wrong.
 
 Recurring IP character required:
-Rice Chog — a small hand-drawn creature drawn with a THICK BLACK MARKER LINE and a HOLLOW white body (never solid-black-filled). It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Match the attached reference image for the character's identity, but not its pose. Rice Chog must PERFORM the core action, not decorate.
+Rice Chog — copy the ATTACHED reference exactly.
+- LINE: very thick, bold, rounded black marker outline, even weight everywhere — a fat felt-tip pen. Never thin pen lines. Slightly wobbly, hand-inked.
+- HEAD-CROWN: the whole head is ONE big chunky rounded STAR — a plump sea-star or a kid's sun drawing — with ~9-10 short, rounded, stubby points. The star outline IS the head; one continuous fat bulge. Never sharp thin spikes, never a spiky hedgehog.
+- BODY: hollow white inside, only the black outline — never filled black. The interior stays PLAIN: no circle, ring, spot, button, or belly marking of any kind. A small rounded lump tucked under the big head, with two stubby looping arms and two short stubby legs ending in tiny oval feet.
+- FACE, grouped low-center of the head: two hollow donut eyes (open O rings — never solid dots), a tiny solid nose dot below and between them, two short cheek dashes. No mouth.
+- PROPORTION: small, chubby, top-heavy. The head dominates. Never a tall empty body.
+Match the reference for identity; change ONLY the arm/leg pose. Show emotion with small symbols near the head (?, !, sweat drop), never by altering the face. Rice Chog must PERFORM the core conceptual action, not decorate the scene. Deadpan, charming but never cute. No real logos.
 
 Theme:
 Capture-to-asset: one raw input becomes several reusable pieces.

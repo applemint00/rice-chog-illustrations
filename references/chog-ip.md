@@ -13,23 +13,34 @@ By default Chog appears in every picture. Chog is not a mascot, not a sticker, n
 > even with `assets/rice-chog-reference.png` attached — the words fought the image. Use this wording
 > verbatim in prompts. Do not revert to the old phrasing.
 
-- **Line weight comes first.** A **very thick, bold, rounded marker outline of even weight everywhere** — **never thin pen lines**. This is what breaks most often in real runs, so it leads every prompt.
-- Small hand-drawn creature with a **hollow, white body**. **Never solid-black-filled** (this is the core difference from a plain black blob).
-- **The body interior is plain hollow white**: **no circle, ring, spot, button, or belly marking of any kind** inside the body outline.
-- **Chunky rounded star-head**: ~9–10 **thick, blunt, rounded points** fanning out like a chestnut burr or a child's drawing of the sun. They are stubby lobes, **not thin spikes**. This silhouette is the signature — keep it recognizable.
-- **Top-heavy proportions**: the head is the biggest part of the figure, taking up roughly two thirds; everything else tucks underneath it.
-- Face: sits **low on the head**. Two **hollow donut eyes** — thick rings with white centres, **never filled dots**. A small solid nose dot between and below them. Two short thick cheek dashes. Usually no mouth. Blank, calm, deadpan.
-- Body: a small **chubby rounded U-belly**, hollow, clearly smaller than the head.
-- Limbs: **thick looping arms** drawn as closed loops, and two **short stubby looped legs**. Not thin lines.
-- Line weight heavy and fairly even, with a slight hand-drawn wobble — marker feel, not vector.
+Five slots, in the order they belong in a prompt. Labelled slots survive better than one long
+sentence — the model holds each attribute separately instead of averaging them away.
+
+- **LINE** — a very thick, bold, rounded black marker outline of even weight everywhere, like a **fat felt-tip pen**. **Never thin pen lines.** Slightly wobbly, hand-inked. This is what breaks most often in real runs, so it leads every prompt.
+- **HEAD-CROWN** — the whole head is ONE big chunky rounded **STAR** — a plump sea-star or a kid's sun drawing — with ~9–10 short, rounded, stubby points. **The star outline IS the head; one continuous fat bulge**, not a face with spikes attached to it. Never sharp thin spikes, never a spiky hedgehog.
+- **BODY** — hollow white inside, only the black outline, **never filled black**. The interior stays **PLAIN**: no circle, ring, spot, button, or belly marking of any kind. A small rounded lump tucked under the big head, with two stubby looping arms and two short stubby legs ending in tiny oval feet.
+- **FACE** — grouped low-center of the head: two **hollow donut eyes** (open **O rings** — never solid dots), a tiny solid nose dot below and between them, two short cheek dashes. **No mouth.**
+- **PROPORTION** — small, chubby, top-heavy. The head dominates. **Never a tall empty body.**
 
 ### Prompt paragraph (copy verbatim)
 
 ```text
-Rice Chog — a small hand-drawn creature drawn with a very THICK, bold, rounded marker outline of even weight everywhere — never thin pen lines. The body is a HOLLOW white shape (never solid-black-filled), and its interior is PLAIN hollow white — NO circle, ring, spot, button, or belly marking of any kind inside the body outline. It is chubby and top-heavy: a big chunky rounded star-head (~9-10 thick, blunt, rounded points fanning out like a burr or a child's drawing of the sun — NOT thin spikes) takes up most of the figure, with a much smaller rounded U-shaped body tucked underneath. The face sits low on the head: two hollow donut eyes (thick rings with white centres, never filled dots), a small solid nose dot, two short thick cheek dashes, no mouth — blank and deadpan. Thick looping arms drawn as closed loops, and two short stubby looped legs. Match the attached reference image for identity; change ONLY the facial expression and the arm/leg pose. Rice Chog must PERFORM the core conceptual action, not decorate the scene. Keep it serious, deadpan, and slightly bizarre — not cute. No real logos.
+Rice Chog — copy the ATTACHED reference exactly.
+- LINE: very thick, bold, rounded black marker outline, even weight everywhere — a fat felt-tip pen. Never thin pen lines. Slightly wobbly, hand-inked.
+- HEAD-CROWN: the whole head is ONE big chunky rounded STAR — a plump sea-star or a kid's sun drawing — with ~9-10 short, rounded, stubby points. The star outline IS the head; one continuous fat bulge. Never sharp thin spikes, never a spiky hedgehog.
+- BODY: hollow white inside, only the black outline — never filled black. The interior stays PLAIN: no circle, ring, spot, button, or belly marking of any kind. A small rounded lump tucked under the big head, with two stubby looping arms and two short stubby legs ending in tiny oval feet.
+- FACE, grouped low-center of the head: two hollow donut eyes (open O rings — never solid dots), a tiny solid nose dot below and between them, two short cheek dashes. No mouth.
+- PROPORTION: small, chubby, top-heavy. The head dominates. Never a tall empty body.
+Match the reference for identity; change ONLY the arm/leg pose. Show emotion with small symbols near the head (?, !, sweat drop), never by altering the face. Rice Chog must PERFORM the core conceptual action, not decorate the scene. Deadpan, charming but never cute. No real logos.
 ```
 
-**"Identity is fixed; only expression and pose change."** The reference pins the body, head, eyes, and line weight. What a shot is allowed to vary is the face's expression and where the arms and legs are. Everything else is the same creature every time.
+**Identity is fixed; only the pose changes.** The reference pins the line, head, body, face, and
+proportions. The one thing a shot may vary is **where the arms and legs are**.
+
+**The face never changes.** With no mouth and fixed ring eyes there is no expression range to work
+with — trying to emote through the face just pushes the character off-model. Carry feeling with
+**small symbols near the head** instead: `?` for confusion, `!` for realisation, a sweat drop for
+strain, a few motion ticks for effort. The body stays deadpan while the symbol does the acting.
 
 ## Secondary figures — also Chogs
 

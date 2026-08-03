@@ -15,7 +15,8 @@
 - Chog carries the core action, not just decoration.
 - **Every other figure is a mini-Chog** — crowds, users, teams, opponents, bystanders, agents all carry the same crown and hollow outline. No generic human silhouettes, stick figures, or user/account icons.
 - Figure scale committed to one option: either **one BIG main Chog + clearly smaller minis**, or **all equal minis**. No ambiguous in-between sizes.
-- Identity unchanged from the reference — only the facial expression and arm/leg pose differ.
+- Identity unchanged from the reference — only the arm/leg pose differs.
+- Feeling is carried by a small symbol near the head (`?`, `!`, sweat drop), never by a changed face.
 - No real logos or brand marks anywhere.
 - No copied old composition — a fresh metaphor for this article.
 - Absurd, creative, interesting.
@@ -64,7 +65,7 @@ Regenerate or locally edit if:
 - Human/user icons appeared: re-prompt "every other figure is a Rice Chog with the same thick outline and star-head, never a person icon or stick figure".
 - Background glowed or washed: use the "flatten a glowing or washed background" edit prompt in `prompt-template.md`.
 - Labels look typed: use the "redo typed-looking lettering" edit prompt.
-- Lines came out thin: use the "thicken lines that came out thin" edit prompt.
+- Lines came out thin: **the most common residual failure.** Fix with a local edit first — the "thicken lines that came out thin" prompt in `prompt-template.md` — rather than regenerating, since everything else is usually right. If it keeps recurring across shots, move the LINE slot to the very top of the IP paragraph and re-run.
 - Belly got a marking: use the "pull the character back on-model" edit prompt — it now names the plain-interior rule.
 - Sizes read as a muddle: restate the figure-scale choice explicitly — "one BIG main Chog, all others clearly smaller" or "all Chogs the same small size".
 
